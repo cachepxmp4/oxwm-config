@@ -43,29 +43,29 @@ oxwm.bar.set_scheme_selected(colors.white, colors.gray, colors.white)
 
 oxwm.bar.set_blocks({
     oxwm.bar.block.shell({
-        format = "{}",
+        format = " {}",
         command = "uname -r",
         interval = 3600,
         color = colors.light,
         underline = true,
     }),
     oxwm.bar.block.ram({
-        format = "RAM: {used}/{total} GB",
+        format = " {used}/{total} GB",
         interval = 5,
         color = colors.light,
         underline = true,
     }),
     oxwm.bar.block.battery({
-        charging = "BAT+: {}%",
-        discharging = "BAT: {}%",
-        full = "BAT: 100%",
+        charging = "   {}%",
+        discharging = "   {}%",
+        full = "   100%",
         battery_name = "BAT0",
         interval = 10,
         color = colors.light,
         underline = true,
     }),
     oxwm.bar.block.datetime({
-        format = "{}",
+        format = " {}",
         date_format = "%a %b %d  %-I:%M %P",
         interval = 30,
         color = colors.white,
