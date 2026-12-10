@@ -36,7 +36,7 @@ oxwm.gaps.set_inner(6, 6)
 oxwm.gaps.set_outer(6, 6)
 
 -- bar
-oxwm.bar.set_font("monospace:size=10")
+oxwm.bar.set_font("JetBrainsMono Nerd Font:size=10")
 oxwm.bar.set_scheme_normal(colors.light, colors.bg, colors.gray)
 oxwm.bar.set_scheme_occupied(colors.white, colors.bg, colors.light)
 oxwm.bar.set_scheme_selected(colors.white, colors.gray, colors.white)
@@ -56,9 +56,9 @@ oxwm.bar.set_blocks({
         underline = true,
     }),
     oxwm.bar.block.battery({
-        charging = "   {}%",
-        discharging = "   {}%",
-        full = "   100%",
+        charging = " {}%",
+        discharging = " {}%",
+        full = " 100%",
         battery_name = "BAT0",
         interval = 10,
         color = colors.light,
